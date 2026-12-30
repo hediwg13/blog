@@ -11,14 +11,6 @@ tags:
   - 한국경제
 ---
 
-![첨부 이미지]({{ '/assets/images/2026-10-16-did-welfare-ruin-europe-1.webp' | relative_url }})
-
-![첨부 이미지]({{ '/assets/images/2026-10-16-did-welfare-ruin-europe-2.webp' | relative_url }})
-
-![첨부 이미지]({{ '/assets/images/2026-10-16-did-welfare-ruin-europe-3.webp' | relative_url }})
-
-![첨부 이미지]({{ '/assets/images/2026-10-16-did-welfare-ruin-europe-4.webp' | relative_url }})
-
 시험기간이라 공부 말고 다 재밌어서, 개인적으로 궁금했던 내용을 좀 찾아보고 정리를 했습니다.
 
 대부분의 한국 트윗들은 다들 자기가 보고 싶은 데로 보는 것 같더라고요
@@ -44,6 +36,8 @@ EU가 만들어지고, 독일이 통일했으며, 소련이 붕괴했습니다.
 그리고 이러한 구조적 둔화를 만들었던 것으로 가장 많이 지적받는 건 역시나, IT 산업의 성장세에서 유럽이 뒤쳐졌기 때문입니다.
 그렇다면 왜 유럽은 생산성 성장에 실패했을까요?
 
+![첨부 이미지]({{ '/assets/images/2026-10-16-did-welfare-ruin-europe-1.webp' | relative_url }})
+
 ---
 
 일단, 가장 많이 지적되는 건 역시 혁신 기업의 부재입니다.
@@ -58,11 +52,15 @@ IIF의 분석에 의하면, 미국과 EU의 투자율 자체는 거의 비슷하
 (중국이 R&D에 돈을 많이 쏟는 건 자본집약적 제조업을 하는 중국의 특성상 많이 찍힐 숫 밖에 없습니다. 한국도 OECD 국가 중 이스라엘 다음인 2위지만 민간이 78%를 차지하고 있어서 사실 미국보다 돈 많이 쓴다고 보긴 힘듭니다)
 다시 말해 돈을 그냥 많이 쓰는 게 아니라, 제대로 된 곳에 써야 한다는 것이죠.
 
+![첨부 이미지]({{ '/assets/images/2026-10-16-did-welfare-ruin-europe-2.webp' | relative_url }})
+
 ---
 
 최근 IMF의 자료를 보면 더욱 더 적나라하게 지적하고 있습니다.
 EU의 무역장벽으로 인해 경쟁압이 없어서 기업들은 파괴적 혁신을 더 적게 하고, 금융 제약이 너무 심해서 기업들이 과감한 투자에 제한을 받는다는 점이죠
 안전하지만 경직된 기업 시스템이 생산성의 극대화를 막고 있다는 점입니다.
+
+![첨부 이미지]({{ '/assets/images/2026-10-16-did-welfare-ruin-europe-3.webp' | relative_url }})
 
 ---
 
@@ -70,6 +68,8 @@ EU의 무역장벽으로 인해 경쟁압이 없어서 기업들은 파괴적 �
 
 그리고 이러한 문제점의 원인으로 scalability와 Financial fragmentation을 지적했습니다.
 유럽의 규제 파편화로 인한 스케일업 한계와, 금융 유동성 제약이 미국에 비해 기업의 성장성에 한계를 제시하고, 이것이 밸류에이션의 할인으로 이어진다는 것이었죠.
+
+![첨부 이미지]({{ '/assets/images/2026-10-16-did-welfare-ruin-europe-4.webp' | relative_url }})
 
 ---
 

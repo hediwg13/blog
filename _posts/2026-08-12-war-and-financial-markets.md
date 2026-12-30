@@ -12,22 +12,14 @@ tags:
   - BIS
 ---
 
-![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-1.webp' | relative_url }})
-
-![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-2.webp' | relative_url }})
-
-![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-3.webp' | relative_url }})
-
-![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-4.webp' | relative_url }})
-
-![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-5.webp' | relative_url }})
-
 최근에 지정학 관련 경제 보고서를 읽고 나니, 앞으로 지정학적 충격이 더 일어날 수도 있다보니 훨씬 더 관심이 가더라고요.
 그래서 관련해서 지정학적 충격이 금융 시장에 어떤 영향을 끼치는지에 관한 논문 두개를 정리해봤습니다!
 
 첫 번 째 논문은 IMF에서 발행한 GEOPOLITICAL RISKS: IMPLICATIONS FOR ASSET PRICES AND FINANCIAL STABILITY 입니다.
 
 전반적인 지정학적 충격이 여러 금융 시장에서 어떠한 모습으로 나타나는지에 관한 논문인데, 자산가격이나 CDS 프리미엄이 어떻게 영향을 끼치는지에 대한 논문이었습니다.
+
+![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-1.webp' | relative_url }})
 
 ---
 
@@ -39,6 +31,8 @@ tags:
 흥미로운 점은, 주가가 아니라 각국의 sovereign risk를 반영하는 SCDS 프리미엄은 압도적으로 개발도상국과 에너지 수입국이 치솟는다는 겁니다.
 전쟁이라는 단기적 이벤트가 발생했을 때 취하는 가장 좋은 전략은 커머디티 수입 국가와 개발도상국의 채권에 숏을 치고, 수출국가와 에너지 관련 주식에 롱을 잡는 게 좋아보이네요.
 
+![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-2.webp' | relative_url }})
+
 ---
 
 두번째로, 지정학적 충격의 크기에 따른 금융 시장의 충격입니다.
@@ -46,6 +40,8 @@ tags:
 
 재밌는 건 3번과 4번입니다. 3번과 4번은 각각 VIX 지수에서 위험회피 성향과 경제 불확실성을 분리한 지표를 활용했는데요.
 쉽게 말해 투매는 일시적이고 바로 반등이 나오지만, 전반적인 위험 인식 지수는 더 올라간다는 점입니다.
+
+![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-3.webp' | relative_url }})
 
 ---
 
@@ -61,6 +57,8 @@ tags:
 한편, 이번 이란 전쟁 때에는 분명 4월 즈음에는 사모 금융 리스크로 인한 동남아 쪽이 환과 채권이 박살이 나고 있었는데 지금은 잘 모르겠네요.
 베센트가 잘 막았는지는 몰라도, 은행주에 대한 꽤 비대칭적인 기회가 있을지도 모르겠습니다.
 
+![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-4.webp' | relative_url }})
+
 ---
 
 마지막으로, 역시 전쟁이 가장 큰 피해를 입히는 건 채권 시장입니다.
@@ -75,6 +73,8 @@ tags:
 연구결과는 크게 두 가지인데요.
 1) SCDS는 실제 사건(Act)보다는 위협(Threat)에 더 큰 리스크를 부여한다
 2) 지정학적 이벤트는 금융시장이 연약할 때(fragile) 훨씬 더 SCDS에게 치명타를 입힌다 였습니다.
+
+![첨부 이미지]({{ '/assets/images/2026-08-12-war-and-financial-markets-5.webp' | relative_url }})
 
 ---
 
