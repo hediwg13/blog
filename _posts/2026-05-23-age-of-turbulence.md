@@ -3,6 +3,7 @@ layout: post
 title: "주말 독후감 : 격동의 시대"
 date: 2026-05-23 03:01:00 +0900
 author: "@twi1526304"
+category: "독후감"
 source: "https://x.com/twi1526304/status/2058020503731023917"
 tags:
   - 독후감

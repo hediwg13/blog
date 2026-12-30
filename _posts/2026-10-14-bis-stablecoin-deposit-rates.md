@@ -3,6 +3,7 @@ layout: post
 title: "BIS 보고서: 스테이블코인과 예금 금리의 관계"
 date: 2026-10-14 04:12:00 +0900
 author: "@twi1526304"
+category: "정보성 글"
 source: "https://x.com/twi1526304/status/2110222252784472448"
 tags:
   - BIS

@@ -3,6 +3,7 @@ layout: post
 title: "최근에 읽은 논문 정리 : Memory, Institutions, and the Domestic Politics of South Korean–Japanese Relations"
 date: 2026-08-28 14:05:00 +0900
 author: "@twi1526304"
+category: "정보성 글"
 source: "https://x.com/twi1526304/status/2093339185981833391"
 tags:
   - 논문

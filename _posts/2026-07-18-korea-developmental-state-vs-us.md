@@ -3,6 +3,7 @@ layout: post
 title: "한국 경제 발전 모델과 미국·일본의 영향 (박정희~전두환 시기)"
 date: 2026-07-18 10:39:00 +0900
 author: "@twi1526304"
+category: "정보성 글"
 source: "https://x.com/twi1526304/status/2078429430092025933"
 tags:
   - 한국경제사

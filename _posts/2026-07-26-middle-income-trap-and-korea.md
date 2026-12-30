@@ -3,6 +3,7 @@ layout: post
 title: "중진국 함정(3i 전략)과 동아시아·동남아·라틴아메리카 중진국 진입 모델 비교"
 date: 2026-07-26 01:47:00 +0900
 author: "@twi1526304"
+category: "정보성 글"
 source: "https://x.com/twi1526304/status/2081194573112692765"
 tags:
   - 한국경제사

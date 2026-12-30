@@ -3,6 +3,7 @@ layout: post
 title: "이번 주 독후감 3 : 우리는 어떻게 연결되어 있는가 : 동아시아 국제관계와 전략적 파트너쉽"
 date: 2026-05-26 22:21:00 +0900
 author: "@twi1526304"
+category: "독후감"
 source: "https://x.com/twi1526304/status/2059399511622193163"
 tags:
   - 독후감

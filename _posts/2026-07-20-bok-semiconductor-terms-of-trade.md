@@ -3,6 +3,7 @@ layout: post
 title: "한국은행 리포트: 이번 교역조건 개선은 왜 다른가 (반도체 경기 호조)"
 date: 2026-07-20 01:39:00 +0900
 author: "@twi1526304"
+category: "정보성 글"
 source: "https://x.com/twi1526304/status/2079018376559825391"
 tags:
   - 한국은행
