@@ -25,6 +25,8 @@ tags:
 
 즉, 고부가가치 제조업으로 먹고살던 선진국들은 90년대 중반 이후 IT와 금융 서비스업 위주로 재편되는 새로운 산업 구조에 적응하지 못하고 그대로 꼬라박은 것에 가깝습니다.
 
+![미국·EU·일본 생산성 둔화 및 시간당 GDP 격차]({{ '/assets/images/2026-10-26-productivity-divergence.png' | relative_url }})
+
 한국은 그럼 이 함정을 피할 수있나요?
 
 글쎄요.
@@ -34,6 +36,10 @@ tags:
 1차 산업도 엄청나게 강하고, 에너지 자립도 성공했죠)
 
 그나마 서비스 비중이 높은 영국도 음...
+
+![미국·영국 서비스 수지 흑자 및 서비스 수출 확대]({{ '/assets/images/2026-10-26-services-trade-surplus.png' | relative_url }})
+
+![중국 제조업 부가가치 세계 비중 및 주요국 비교]({{ '/assets/images/2026-10-26-china-manufacturing-mva.png' | relative_url }})
 
 ---
 
