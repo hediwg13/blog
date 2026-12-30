@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0A0A0A;
+      --paper: #FAFAFA;
+      --panel: #E3E3E3;
+      --magenta: #FF1FCB;
+      --blue: #1592FF;
+      --green: #00A63C;
+      --orange: #FF4B12;
+      --grey: #A9ACB4;
+      --grid-gap: 3px;
+    }
+
+    * {
+      box-sizing: border-box;
+      border-radius: 0 !important;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--ink);
+      color: var(--ink);
+      font-family: 'Archivo', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .site-shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: var(--grid-gap);
+      background: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      gap: var(--grid-gap);
+    }
+
+    /* Top Bar */
+    .topbar {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: var(--grid-gap);
+      background: var(--ink);
+    }
+
+    .brand-bar {
+      background: var(--paper);
+      padding: 16px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-title {
+      font-size: clamp(20px, 2.4vw, 28px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-dot {
+      width: 14px;
+      height: 14px;
+      background: var(--magenta);
+      display: inline-block;
+      border: 2px solid var(--ink);
+    }
+
+    .brand-sub {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: var(--panel);
+      padding: 4px 10px;
+      border: 2px solid var(--ink);
+    }
+
+    .checker-box {
+      width: 84px;
+      min-height: 100%;
+      background-image: conic-gradient(var(--magenta) 25%, var(--grey) 0 50%, var(--magenta) 0 75%, var(--grey) 0);
+      background-size: 28px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 18px;
+    }
+
+    .checker-box span {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 4px 8px;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: auto;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: var(--grid-gap);
+      background: var(--ink);
+    }
+
+    .footer-main {
+      background: var(--grey);
+      padding: 16px 22px;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .footer-tag {
+      background: var(--orange);
+      color: var(--ink);
+      padding: 16px 22px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+    }
+
+    @media (max-width: 720px) {
+      .brand-sub { display: none; }
+      .checker-box { width: 56px; background-size: 18px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand-bar" href="{{ '/' | relative_url }}">
+        <span class="brand-title">
+          <span class="brand-dot"></span>
+          {{ site.title }}
+        </span>
+        <span class="brand-sub">@twi1526304 ARCHIVE</span>
+      </a>
+      <a class="checker-box" href="https://x.com/twi1526304" target="_blank" rel="noopener" title="X(@twi1526304)">
+        <span>X ↗</span>
+      </a>
+    </header>
+
+    {{ content }}
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <span>ARCHIVE OF @twi1526304</span>
+        <span>{{ site.posts | size }} POSTS · BUILT WITH JEKYLL</span>
+      </div>
+      <a class="footer-tag" href="{{ '/' | relative_url }}">TOP ↑</a>
+    </footer>
+  </div>
+</body>
+</html>

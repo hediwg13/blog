@@ -1,0 +1,170 @@
+---
+layout: default
+---
+
+<style>
+  .post-hero {
+    padding: 28px 28px 24px;
+    background: var(--paper);
+    position: relative;
+  }
+  .post-hero.cat-독후감 { background: var(--magenta); }
+  .post-hero.cat-정보성-글 { background: var(--blue); }
+  .post-hero.cat-주절주절 { background: var(--green); }
+
+  .post-hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+
+  .post-cat-pill {
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 13px;
+    font-weight: 800;
+    padding: 5px 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .post-date-pill {
+    background: var(--paper);
+    color: var(--ink);
+    border: 2px solid var(--ink);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 10px;
+  }
+
+  .post-hero-title {
+    margin: 0;
+    font-size: clamp(24px, 3.5vw, 40px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  .post-article {
+    background: var(--paper);
+    padding: 32px 28px;
+    font-size: 16px;
+    line-height: 1.85;
+  }
+
+  .post-article p {
+    margin: 0 0 1.25em 0;
+  }
+
+  .post-article h1, .post-article h2, .post-article h3 {
+    margin-top: 1.8em;
+    margin-bottom: 0.8em;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    border-left: 6px solid var(--ink);
+    padding-left: 12px;
+  }
+
+  .post-article hr {
+    border: 0;
+    border-top: 3px solid var(--ink);
+    margin: 2em 0;
+  }
+
+  .post-article img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1.5em 0;
+    border: 3px solid var(--ink);
+  }
+
+  .post-article a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    font-weight: 600;
+  }
+
+  .post-article a:hover {
+    background: var(--magenta);
+  }
+
+  .post-article ul, .post-article ol {
+    padding-left: 1.5em;
+    margin: 1em 0 1.5em;
+  }
+
+  .post-article li {
+    margin-bottom: 0.5em;
+  }
+
+  .post-nav-bar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--grid-gap);
+    background: var(--ink);
+  }
+
+  .post-nav-btn {
+    padding: 18px 22px;
+    font-weight: 800;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .post-nav-btn.back {
+    background: var(--panel);
+  }
+  .post-nav-btn.back:hover {
+    background: var(--orange);
+  }
+
+  .post-nav-btn.source {
+    background: var(--grey);
+  }
+  .post-nav-btn.source:hover {
+    background: var(--magenta);
+  }
+
+  @media (max-width: 640px) {
+    .post-hero { padding: 20px 18px; }
+    .post-article { padding: 22px 18px; font-size: 15px; }
+    .post-nav-bar { grid-template-columns: 1fr; }
+  }
+</style>
+
+<article>
+  <div class="post-hero cat-{{ page.category | replace: ' ', '-' }}">
+    <div class="post-hero-top">
+      <span class="post-cat-pill">{{ page.category | default: "ARCHIVE" }}</span>
+      <span class="post-date-pill">{{ page.date | date: "%Y.%m.%d" }} · {{ page.author }}</span>
+    </div>
+    <h1 class="post-hero-title">{{ page.title }}</h1>
+  </div>
+
+  <div class="post-article">
+    {{ content }}
+  </div>
+
+  <div class="post-nav-bar">
+    <a class="post-nav-btn back" href="{{ '/' | relative_url }}">
+      <span>← 목록으로 돌아가기</span>
+      <span>INDEX</span>
+    </a>
+    {% if page.source %}
+    <a class="post-nav-btn source" href="{{ page.source }}" target="_blank" rel="noopener">
+      <span>X 원문 보기</span>
+      <span>↗</span>
+    </a>
+    {% endif %}
+  </div>
+</article>
