@@ -4,6 +4,8 @@ title: "디지털 앵벌이 하면서 느낀 점"
 date: 2026-12-09 11:51:00 +0900
 author: "@twi1526304"
 category: "주절주절"
+cover: "/assets/images/2026-12-09-digital-hustle-reflections-cover.jpg"
+hero_cover: true
 source: "https://x.com/twi1526304/status/2130631465746710635"
 tags:
   - 주절주절

@@ -4,6 +4,7 @@ title: "주말에 읽은 책 정리 3) 1945년 이후 미국 보수주의의 지
 date: 2026-08-03 08:37:00 +0900
 author: "@twi1526304"
 category: "독후감"
+cover: "/assets/images/2026-08-03-conservative-intellectual-movement-1.webp"
 source: "https://x.com/twi1526304/status/2084196837763010627"
 tags:
   - 독후감

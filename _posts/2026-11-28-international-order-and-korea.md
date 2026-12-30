@@ -4,6 +4,8 @@ title: "미국이 세운 국제 질서의 균열과 한국의 선택"
 date: 2026-11-28 15:07:00 +0900
 author: "@twi1526304"
 category: "주절주절"
+cover: "/assets/images/2026-11-28-international-order-and-korea-cover.jpg"
+hero_cover: true
 source: "https://x.com/twi1526304/status/2126694374264524802"
 tags:
   - 주절주절

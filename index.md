@@ -4,13 +4,13 @@ layout: default
 
 <style>
   .index-wrap {
-    max-width: 860px;
+    max-width: 880px;
     margin: 0 auto;
   }
 
   .index-hero {
     padding: 36px 36px 32px;
-    margin-bottom: 32px;
+    margin-bottom: 24px;
   }
 
   .index-hero-title {
@@ -27,6 +27,21 @@ layout: default
     font-size: 16px;
     color: var(--blue-body);
     line-height: 1.6;
+  }
+
+  .hero-banner-wrap {
+    margin-bottom: 36px;
+    border: 1px solid var(--blue-border);
+    background: var(--cream);
+    overflow: hidden;
+  }
+
+  .hero-banner-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+    object-fit: cover;
   }
 
   .filter-bar {
@@ -68,20 +83,43 @@ layout: default
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    padding: 20px 6px;
+    padding: 18px 8px;
     border-bottom: 1px solid var(--blue-line);
-    transition: background 0.15s ease, padding-left 0.15s ease;
+    transition: background 0.15s ease;
   }
 
   .editorial-row:hover {
     background: rgba(23, 57, 182, 0.035);
-    padding-left: 12px;
+  }
+
+  .row-main {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .row-thumb {
+    width: 112px;
+    height: 78px;
+    flex-shrink: 0;
+    border: 1px solid var(--blue-line);
+    background: var(--cream);
+    overflow: hidden;
+  }
+
+  .row-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 
   .row-left {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 7px;
     min-width: 0;
   }
 
@@ -96,7 +134,7 @@ layout: default
 
   .row-title {
     margin: 0;
-    font-size: 18px;
+    font-size: 17.5px;
     font-weight: 500;
     line-height: 1.4;
     letter-spacing: -0.015em;
@@ -117,7 +155,9 @@ layout: default
 
   @media (max-width: 640px) {
     .index-hero { padding: 24px 20px; }
-    .row-title { font-size: 16.5px; }
+    .row-thumb { width: 84px; height: 60px; }
+    .row-main { gap: 14px; }
+    .row-title { font-size: 15.5px; }
   }
 </style>
 
@@ -135,15 +175,26 @@ layout: default
     </div>
   </section>
 
+  <div class="hero-banner-wrap">
+    <img class="hero-banner-img" src="{{ '/assets/images/hero-archive-banner.jpg' | relative_url }}" alt="독후감 · 논문 · 생각 아카이브 표지">
+  </div>
+
   <section class="editorial-list" id="editorialList">
     {% for post in site.posts %}
       <a class="editorial-row" href="{{ post.url | relative_url }}" data-category="{{ post.category }}">
-        <div class="row-left">
-          <div class="row-meta">
-            <span class="pill-badge" style="padding: 2px 10px; font-size: 11.5px;">{{ post.category }}</span>
-            <span>{{ post.date | date: "%Y.%m.%d" }}</span>
+        <div class="row-main">
+          {% if post.cover %}
+          <div class="row-thumb">
+            <img src="{{ post.cover | relative_url }}" alt="{{ post.title | escape }}" loading="lazy">
           </div>
-          <h2 class="row-title">{{ post.title | escape }}</h2>
+          {% endif %}
+          <div class="row-left">
+            <div class="row-meta">
+              <span class="pill-badge" style="padding: 2px 10px; font-size: 11.5px;">{{ post.category }}</span>
+              <span>{{ post.date | date: "%Y.%m.%d" }}</span>
+            </div>
+            <h2 class="row-title">{{ post.title | escape }}</h2>
+          </div>
         </div>
         <span class="row-arrow">→</span>
       </a>

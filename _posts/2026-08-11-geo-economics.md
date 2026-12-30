@@ -4,6 +4,7 @@ title: "주말에 읽은 책(?) 정리 4) GEO-ECONOMICS"
 date: 2026-08-11 14:00:00 +0900
 author: "@twi1526304"
 category: "독후감"
+cover: "/assets/images/2026-08-11-geo-economics-1.webp"
 source: "https://x.com/twi1526304/status/2087177339675529246"
 tags:
   - 독후감

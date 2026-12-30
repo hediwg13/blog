@@ -4,6 +4,7 @@ title: "이번 주 독후감 4 : 일본의 30년 경험에서 무엇을 배울 �
 date: 2026-05-27 15:34:00 +0900
 author: "@twi1526304"
 category: "독후감"
+cover: "/assets/images/2026-05-27-japans-30-years-experience-1.webp"
 source: "https://x.com/twi1526304/status/2059659564975562908"
 tags:
   - 독후감

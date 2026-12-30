@@ -4,6 +4,7 @@ title: "유럽은 복지 때문에 망했을까? (생산성 격차와 스케일�
 date: 2026-10-16 10:07:00 +0900
 author: "@twi1526304"
 category: "정보성 글"
+cover: "/assets/images/2026-10-16-did-welfare-ruin-europe-1.webp"
 source: "https://x.com/twi1526304/status/2111036192292803011"
 tags:
   - 유럽경제

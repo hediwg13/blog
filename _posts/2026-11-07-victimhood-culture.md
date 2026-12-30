@@ -4,6 +4,7 @@ title: "피해자성(Victimhood)의 특권화와 사법의 역할"
 date: 2026-11-07 00:13:00 +0900
 author: "@twi1526304"
 category: "주절주절"
+cover: "/assets/images/2026-11-07-victimhood-culture-1.webp"
 source: "https://x.com/twi1526304/status/2118859407371194484"
 tags:
   - 주절주절

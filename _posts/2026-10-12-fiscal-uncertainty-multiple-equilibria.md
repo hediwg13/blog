@@ -4,6 +4,7 @@ title: "재정 불확실성과 채권 디폴트의 다중 균형 논문 정리"
 date: 2026-10-12 09:49:00 +0900
 author: "@twi1526304"
 category: "정보성 글"
+cover: "/assets/images/2026-10-12-fiscal-uncertainty-multiple-equilibria-1.webp"
 source: "https://x.com/twi1526304/status/2109582307581677753"
 tags:
   - 논문

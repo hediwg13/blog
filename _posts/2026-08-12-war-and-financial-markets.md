@@ -4,6 +4,7 @@ title: "전쟁은 금융 시장에 어떠한 영향을 줄까? (IMF·BIS 논문 
 date: 2026-08-12 05:02:00 +0900
 author: "@twi1526304"
 category: "정보성 글"
+cover: "/assets/images/2026-08-12-war-and-financial-markets-1.webp"
 source: "https://x.com/twi1526304/status/2087404453691376037"
 tags:
   - 논문

@@ -4,6 +4,7 @@ title: "이번 주 독후감 1 : 돈을 찍어내는 제왕 연준"
 date: 2026-05-26 03:43:00 +0900
 author: "@twi1526304"
 category: "독후감"
+cover: "/assets/images/2026-05-26-lords-of-easy-money-1.webp"
 source: "https://x.com/twi1526304/status/2059118106791010633"
 tags:
   - 독후감

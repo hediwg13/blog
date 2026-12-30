@@ -4,6 +4,8 @@ title: "제국과 인문학의 필요성에 대한 단상"
 date: 2026-12-02 04:09:00 +0900
 author: "@twi1526304"
 category: "주절주절"
+cover: "/assets/images/2026-12-02-empire-and-humanities-cover.jpg"
+hero_cover: true
 source: "https://x.com/twi1526304/status/2127978397540458858"
 tags:
   - 주절주절

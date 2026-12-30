@@ -4,6 +4,7 @@ title: "일본의 잃어버린 수십 년과 선진국 성장 정체의 구조�
 date: 2026-10-26 01:45:00 +0900
 author: "@twi1526304"
 category: "정보성 글"
+cover: "/assets/images/2026-10-26-productivity-divergence.png"
 source: "https://x.com/twi1526304/status/2114533881852698666"
 tags:
   - 정보성 글

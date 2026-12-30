@@ -4,6 +4,7 @@ title: "주말에 읽은 책 정리 2) 아메리칸 시스템의 흥망사"
 date: 2026-08-02 02:47:00 +0900
 author: "@twi1526304"
 category: "독후감"
+cover: "/assets/images/2026-08-02-rise-and-fall-of-american-system-1.webp"
 source: "https://x.com/twi1526304/status/2083746357206990903"
 tags:
   - 독후감

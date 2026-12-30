@@ -4,6 +4,7 @@ title: "재밌게 본 역사책 정리 2 : 결정의 본질"
 date: 2026-03-08 02:03:00 +0900
 author: "@twi1526304"
 category: "독후감"
+cover: "/assets/images/2026-03-08-essence-of-decision-1.webp"
 source: "https://x.com/twi1526304/status/2030464335651443057"
 tags:
   - 독후감

@@ -4,6 +4,8 @@ title: "최근 이것저것 하면서 드는 생각 정리"
 date: 2026-12-17 09:57:00 +0900
 author: "@twi1526304"
 category: "주절주절"
+cover: "/assets/images/2026-12-17-recent-thoughts-cover.jpg"
+hero_cover: true
 source: "https://x.com/twi1526304/status/2133501750934155296"
 tags:
   - 주절주절

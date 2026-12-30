@@ -4,6 +4,8 @@ title: "The Player and the Played: From Gamed Capitalism to 21st-Century Fascism
 date: 2026-10-22 19:53:00 +0900
 author: "@twi1526304"
 category: "독후감"
+cover: "/assets/images/2026-10-22-the-player-and-the-played-cover.jpg"
+hero_cover: true
 source: "https://x.com/twi1526304/status/2113358118113690063"
 tags:
   - 독후감

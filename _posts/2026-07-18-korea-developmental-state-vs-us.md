@@ -4,6 +4,8 @@ title: "한국 경제 발전 모델과 미국·일본의 영향 (박정희~전�
 date: 2026-07-18 10:39:00 +0900
 author: "@twi1526304"
 category: "정보성 글"
+cover: "/assets/images/2026-07-18-korea-developmental-state-vs-us-cover.jpg"
+hero_cover: true
 source: "https://x.com/twi1526304/status/2078429430092025933"
 tags:
   - 한국경제사

@@ -4,6 +4,7 @@ title: "이번 주 독후감 3 : 우리는 어떻게 연결되어 있는가 : �
 date: 2026-05-26 22:21:00 +0900
 author: "@twi1526304"
 category: "독후감"
+cover: "/assets/images/2026-05-26-east-asia-international-relations-1.webp"
 source: "https://x.com/twi1526304/status/2059399511622193163"
 tags:
   - 독후감

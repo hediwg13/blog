@@ -4,6 +4,7 @@ title: "물린 김에 쓰는 독후감 : IRAN’S GRAND STRATEGY (VALI NASR)"
 date: 2026-10-22 10:33:00 +0900
 author: "@twi1526304"
 category: "독후감"
+cover: "/assets/images/2026-10-22-irans-grand-strategy-1.webp"
 source: "https://x.com/twi1526304/status/2113217219052155081"
 tags:
   - 독후감

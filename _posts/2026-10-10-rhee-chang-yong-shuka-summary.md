@@ -4,6 +4,7 @@ title: "슈카월드 이창용 전 한은 총재 발언 요약"
 date: 2026-10-10 09:21:00 +0900
 author: "@twi1526304"
 category: "정보성 글"
+cover: "/assets/images/2026-10-10-rhee-chang-yong-nps-data.png"
 source: "https://x.com/twi1526304/status/2108850459448676614"
 tags:
   - 정보성 글

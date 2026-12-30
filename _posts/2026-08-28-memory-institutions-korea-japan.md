@@ -4,6 +4,7 @@ title: "최근에 읽은 논문 정리 : Memory, Institutions, and the Domestic 
 date: 2026-08-28 14:05:00 +0900
 author: "@twi1526304"
 category: "정보성 글"
+cover: "/assets/images/2026-08-28-memory-institutions-korea-japan-1.webp"
 source: "https://x.com/twi1526304/status/2093339185981833391"
 tags:
   - 논문
